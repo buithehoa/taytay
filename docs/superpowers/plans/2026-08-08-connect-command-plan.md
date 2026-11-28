@@ -1179,4 +1179,4 @@ No source changes expected in this task — nothing to commit. If the smoke test
 
 - [x] **Step 4: Close out the plan**
 
-Per `CLAUDE.md`: check off every completed step in this plan file and add a `**Status: Completed.**` line under the title noting the commit range, then commit the plan update.
+Per `AGENTS.md`: check off every completed step in this plan file and add a `**Status: Completed.**` line under the title noting the commit range, then commit the plan update.

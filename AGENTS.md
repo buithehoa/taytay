@@ -1,6 +1,6 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to AI coding agents (Claude Code, Codex, etc.) when working with code in this repository. Codex is configured (`.codex/config.toml`) to fall back to this file since there's no separate `AGENTS.md`.
+This file provides guidance to AI coding agents (Claude Code, Codex, etc.) when working with code in this repository. It is the repo's canonical instructions file, read natively by Codex and Claude Code; no per-tool fallback configuration is needed.
 
 ## Status
 
